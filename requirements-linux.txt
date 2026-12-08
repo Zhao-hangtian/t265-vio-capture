@@ -1,0 +1,8 @@
+# Install pyrealsense2 separately via scripts/linux/install.sh.
+# Verified on Ubuntu 26.04 ARM64 / CPython 3.14.
+numpy==2.5.5
+Pillow==13.0.0
+rosbags==0.11.11
+pybind11==3.1.0
+setuptools==84.2.1
+wheel==0.48.0

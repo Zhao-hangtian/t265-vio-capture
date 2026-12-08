@@ -1,0 +1,8 @@
+diff --git a/wrappers/python/pyrs_frame.cpp b/wrappers/python/pyrs_frame.cpp
+--- a/wrappers/python/pyrs_frame.cpp
++++ b/wrappers/python/pyrs_frame.cpp
+@@ -126,3 +126,3 @@
+         .def("get_data", get_frame_data, "Retrieve data from the frame handle.", py::keep_alive<0, 1>())
+-        .def_property_readonly("data", get_frame_data, "Data from the frame handle. Identical to calling get_data.", py::keep_alive<0, 1>())
++        .def_property_readonly("data", py::cpp_function(get_frame_data, py::keep_alive<0, 1>()), "Data from the frame handle. Identical to calling get_data.")
+         .def("get_profile", &rs2::frame::get_profile, "Retrieve stream profile from frame handle.")

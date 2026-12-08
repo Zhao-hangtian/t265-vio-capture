@@ -1,0 +1,12 @@
+diff --git a/CMake/connectivity_check.cmake b/CMake/connectivity_check.cmake
+--- a/CMake/connectivity_check.cmake
++++ b/CMake/connectivity_check.cmake
+@@ -1,5 +1,10 @@
+ # License: Apache 2.0. See LICENSE file in root directory.
+ # Copyright(c) 2019 Intel Corporation. All Rights Reserved.
++if(REALSENSE_FIRMWARE_URL MATCHES "^file://")
++    message(STATUS "Using offline firmware files; target_binary verifies pinned upstream hashes")
++    set(INTERNET_CONNECTION ON)
++    return()
++endif()
+ message(STATUS "Checking internet connection...")

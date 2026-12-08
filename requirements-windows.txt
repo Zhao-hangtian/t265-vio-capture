@@ -1,0 +1,4 @@
+pyrealsense2==2.53.1.4623
+numpy==1.26.4
+Pillow==11.3.0
+rosbags==0.10.11

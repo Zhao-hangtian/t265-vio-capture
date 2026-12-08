@@ -1,0 +1,7 @@
+diff --git a/wrappers/python/pyrs_device.cpp b/wrappers/python/pyrs_device.cpp
+--- a/wrappers/python/pyrs_device.cpp
++++ b/wrappers/python/pyrs_device.cpp
+@@ -4,2 +4,3 @@
+ #include "python.hpp"
++#include <iostream>
+ #include <librealsense2/hpp/rs_internal.hpp>
